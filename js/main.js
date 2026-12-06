@@ -37,3 +37,7 @@ botoesFiltro.forEach(function (botao) {
   });
 });
 
+document.querySelectorAll('a[href^="http"]').forEach(function (link) {
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+});
