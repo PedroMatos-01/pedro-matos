@@ -4,69 +4,134 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pedro Henrique de Matos</title>
+  <meta name="description" content="Portfólio de Pedro Henrique de Matos, estudante de Sistemas de Informação na UFLA e futuro desenvolvedor back-end.">
+  <script>try{if(localStorage.getItem("tema")!=="claro")document.documentElement.classList.add("escuro")}catch(e){document.documentElement.classList.add("escuro")}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
 <body>
   <header>
-    <nav>
+    <nav class="miolo">
       <a href="#inicio">Início</a>
       <a href="#sobre">Sobre</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#tecnologias">Tecnologias</a>
       <a href="#projetos">Projetos</a>
-      <button id="botao-tema">Modo escuro</button>
+      <button id="botao-tema" type="button">Modo claro</button>
     </nav>
   </header>
 
   <main>
-    <section id="inicio" class="apresentacao">
-      <div>
+    <section id="inicio" class="miolo apresentacao">
+      <div class="texto">
+        <p class="chip">Membro da Comp Júnior</p>
         <h1>Pedro Henrique de Matos</h1>
-        <p>
+        <p class="lead">
           Estudo <strong>Sistemas de Informação na UFLA</strong> e quero me tornar
           <strong>desenvolvedor back-end</strong>.
         </p>
+        <div class="acoes">
+          <a class="botao" href="#projetos">Ver projetos</a>
+          <a class="botao botao-sec" href="https://github.com/PedroMatos-01">GitHub</a>
+          <a class="botao botao-sec" href="https://www.linkedin.com/in/pedromatos-dev">LinkedIn</a>
+        </div>
       </div>
-      <img src="img/My.jpeg" alt="Foto de Pedro Henrique de Matos" width="200">
+      <div class="moldura">
+        <img src="img/My.jpeg" alt="Foto de Pedro Henrique de Matos" width="280" height="350">
+      </div>
     </section>
 
-    <section id="sobre">
+    <section id="sobre" class="miolo sobre">
       <h2>Sobre mim</h2>
-      <p>
-        Sou estudante de Sistemas de Informação na UFLA, em Lavras (MG),
-        e meu objetivo é trabalhar com desenvolvimento back-end.
-      </p>
-      <h3>Tecnologias</h3>
-      <ul class="tecnologias">
-        <li>Java (básico)</li>
-        <li>Python (básico)</li>
-        <li>C++</li>
-        <li>JavaScript</li>
-        <li>Node.js</li>
-        <li>React</li>
-        <li>HTML e CSS</li>
-        <li>SQL</li>
-      </ul>
+      <div>
+        <p>
+          Sou estudante de Sistemas de Informação na UFLA, em Lavras (MG),
+          e meu objetivo é trabalhar com desenvolvimento back-end.
+        </p>
+      </div>
     </section>
 
-    <section id="projetos">
+    <section id="experiencia" class="miolo experiencia">
+      <h2>Experiência</h2>
+      <div class="vaga">
+        <a class="logo-exp" href="https://www.compjunior.com.br/" aria-label="Site da Comp Júnior"><img src="img/comp-junior.png" alt="Logo da Comp Júnior" width="84" height="84"></a>
+        <div>
+          <h3><a href="https://www.compjunior.com.br/">Comp Júnior</a></h3>
+          <p>Desenvolvedor full stack, atualmente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tecnologias" class="tecnologias">
+      <div class="miolo"><h2>Tecnologias</h2></div>
+      <div class="faixa">
+        <div class="trilho">
+        <ul class="grupo">
+          <li><span class="tile"><img src="img/tech/java.svg" alt="Java (básico)" title="Java (básico)" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/python.svg" alt="Python (básico)" title="Python (básico)" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/cplusplus.svg" alt="C++" title="C++" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/javascript.svg" alt="JavaScript" title="JavaScript" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/nodejs.svg" alt="Node.js" title="Node.js" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/react.svg" alt="React" title="React" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/html5.svg" alt="HTML" title="HTML" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/css3.svg" alt="CSS" title="CSS" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/sql.svg" alt="SQL" title="SQL" width="52" height="52" loading="lazy"></span></li>
+        </ul>
+        <ul class="grupo" aria-hidden="true">
+          <li><span class="tile"><img src="img/tech/java.svg" alt="" title="Java (básico)" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/python.svg" alt="" title="Python (básico)" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/cplusplus.svg" alt="" title="C++" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/javascript.svg" alt="" title="JavaScript" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/nodejs.svg" alt="" title="Node.js" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/react.svg" alt="" title="React" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/html5.svg" alt="" title="HTML" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/css3.svg" alt="" title="CSS" width="52" height="52" loading="lazy"></span></li>
+          <li><span class="tile"><img src="img/tech/sql.svg" alt="" title="SQL" width="52" height="52" loading="lazy"></span></li>
+        </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="miolo">
       <h2>Projetos</h2>
-      <div class="filtros">
-        <button data-filtro="todos">Todos</button>
-        <button data-filtro="java">Java</button>
-        <button data-filtro="javascript">JavaScript</button>
-        <button data-filtro="react">React</button>
+      <div class="filtros" role="group" aria-label="Filtrar projetos por tecnologia">
+        <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-filtro="java" aria-pressed="false">Java</button>
+        <button type="button" data-filtro="javascript" aria-pressed="false">JavaScript</button>
+        <button type="button" data-filtro="react" aria-pressed="false">React</button>
       </div>
       <ul class="projetos">
         <li data-tecnologia="javascript">
-        <a href="https://github.com/PedroMatos-01/biblioteca-back">Biblioteca (back-end)</a>
-        <p>API do sistema de biblioteca.</p>
+          <div>
+            <h3>Biblioteca (back-end)</h3>
+            <p>API do sistema de biblioteca.</p>
+            <ul class="tags"><li>JavaScript</li></ul>
+          </div>
+          <a href="https://github.com/PedroMatos-01/biblioteca-back" aria-label="Ver Biblioteca (back-end) no GitHub">Ver no GitHub</a>
         </li>
         <li data-tecnologia="javascript react">
-        <a href="https://github.com/PedroMatos-01/biblioteca-front">Biblioteca (front-end)</a>
-        <p>Interface em React que consome a API.</p>
+          <div>
+            <h3>Biblioteca (front-end)</h3>
+            <p>Interface em React que consome a API.</p>
+            <ul class="tags"><li>JavaScript</li><li>React</li></ul>
+          </div>
+          <a href="https://github.com/PedroMatos-01/biblioteca-front" aria-label="Ver Biblioteca (front-end) no GitHub">Ver no GitHub</a>
         </li>
       </ul>
+      <p class="vazio" hidden>Ainda não há projetos com essa tecnologia.</p>
     </section>
   </main>
+
+  <footer class="miolo">
+    <p>Pedro Henrique de Matos, Lavras (MG)</p>
+    <div class="contatos">
+      <a href="mailto:pedromatos.dev.br@gmail.com">pedromatos.dev.br@gmail.com</a>
+      <a href="https://www.linkedin.com/in/pedromatos-dev">LinkedIn</a>
+      <a href="https://github.com/PedroMatos-01">GitHub</a>
+    </div>
+  </footer>
 </body>
 </html>
