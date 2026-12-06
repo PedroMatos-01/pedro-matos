@@ -1,29 +1,39 @@
+const raiz = document.documentElement;
 const botaoTema = document.getElementById("botao-tema");
 const botoesFiltro = document.querySelectorAll(".filtros button");
-const projetos = document.querySelectorAll(".projetos li");
+const projetos = document.querySelectorAll(".projetos > li");
+const aviso = document.querySelector(".vazio");
 
-if (localStorage.getItem("tema") === "escuro") {
-  document.body.classList.add("escuro");
+function atualizarBotao() {
+  botaoTema.textContent = raiz.classList.contains("escuro") ? "Modo claro" : "Modo escuro";
 }
 
 botaoTema.addEventListener("click", function () {
-  document.body.classList.toggle("escuro");
-  const ativo = document.body.classList.contains("escuro");
-  localStorage.setItem("tema", ativo ? "escuro" : "claro");
+  const escuro = raiz.classList.toggle("escuro");
+  try {
+    localStorage.setItem("tema", escuro ? "escuro" : "claro");
+  } catch (e) {}
+  atualizarBotao();
 });
+atualizarBotao();
 
 botoesFiltro.forEach(function (botao) {
   botao.addEventListener("click", function () {
     const filtro = botao.dataset.filtro;
+    let visiveis = 0;
+
+    botoesFiltro.forEach(function (b) {
+      b.setAttribute("aria-pressed", b === botao ? "true" : "false");
+    });
 
     projetos.forEach(function (projeto) {
       const tecnologias = projeto.dataset.tecnologia.split(" ");
-
-      if (filtro === "todos" || tecnologias.includes(filtro)) {
-        projeto.style.display = "";
-      } else {
-        projeto.style.display = "none";
-      }
+      const mostrar = filtro === "todos" || tecnologias.includes(filtro);
+      projeto.hidden = !mostrar;
+      if (mostrar) visiveis++;
     });
+
+    aviso.hidden = visiveis > 0;
   });
 });
+
