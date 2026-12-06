@@ -381,3 +381,17 @@ footer a { color: var(--suave); }
 
 
 .vaga h3 a { color: inherit; text-underline-offset: 4px; }
+
+.reconhecimento { margin: 2rem 0 0; max-width: 260px; }
+
+.reconhecimento img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--linha);
+}
+
+.reconhecimento figcaption { margin-top: 0.75rem; color: var(--suave); font-size: 0.95rem; }
+
+.reconhecimento figcaption strong { display: block; color: var(--texto); font-weight: 600; }
